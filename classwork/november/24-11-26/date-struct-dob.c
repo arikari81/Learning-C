@@ -3,7 +3,7 @@
 #include "stdio.h"
 
 struct date{
-    int date : 5;
+    int date : 5; // 5 bits alloted
     int month : 4;
     int year;
 };
