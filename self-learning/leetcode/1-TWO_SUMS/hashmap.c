@@ -11,9 +11,9 @@ typedef struct Node{
 }Node;
 
 void initht(Node *ht){ //for initialising
-    for (int i = 0;; i < PRIME_NUM; i++){
+    for (int i = 0; i < PRIME_NUM; i++){
         ht[i].index ==-1;
-        ht[i].next = NULL
+        ht[i].next = NULL;
     }
 }
 
@@ -41,14 +41,14 @@ int* twoSum(int* nums, int numSize, int target, int* returnSize){
             new->next = NULL;
 
             Node *temp = &ht[hash_num]; //poinitng to the first node at an entry
-            for (; temp->next != NULL;){temp = temp->next}
+            for (; temp->next != NULL;){temp = temp->next;}
             temp->next = new;
         }
     }
 
     //loop for checking
 
-    for (int i = 0; < numSize; i++){
+    for (int i = 0; i < numSize; i++){
         hash_num = hash(target - nums[i]);
 
         if (ht[hash_num].index == -1){continue;}
@@ -88,7 +88,7 @@ void freemem(Node *ht){
 }
 
 int main(){
-    int nums = [2, 4, 6, 3, 8, 7];
+    int *nums = {2, 4, 6, 3, 8, 7};
     int size = sizeof(nums)/sizeof(nums[0]);
     int target = 9;
     int returnsize = 0;
